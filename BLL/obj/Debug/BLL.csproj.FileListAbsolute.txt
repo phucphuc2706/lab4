@@ -1,0 +1,15 @@
+D:\down\ex4\BLL\bin\Debug\BLL.dll.config
+D:\down\ex4\BLL\bin\Debug\BLL.dll
+D:\down\ex4\BLL\bin\Debug\BLL.pdb
+D:\down\ex4\BLL\bin\Debug\EntityFramework.dll
+D:\down\ex4\BLL\bin\Debug\EntityFramework.SqlServer.dll
+D:\down\ex4\BLL\bin\Debug\EntityFramework.xml
+D:\down\ex4\BLL\bin\Debug\EntityFramework.SqlServer.xml
+D:\down\ex4\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+D:\down\ex4\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+D:\down\ex4\BLL\obj\Debug\BLL.csproj.Up2Date
+D:\down\ex4\BLL\obj\Debug\BLL.dll
+D:\down\ex4\BLL\obj\Debug\BLL.pdb
+D:\down\ex4\BLL\bin\Debug\DAL.dll
+D:\down\ex4\BLL\bin\Debug\DAL.pdb
+D:\down\ex4\BLL\bin\Debug\DAL.dll.config

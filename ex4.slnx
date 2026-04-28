@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BLL/BLL.csproj" Id="1122f9da-f023-459a-9252-e3aadf6ce7cd" />
+  <Project Path="DAL/DAL.csproj" Id="f6e9a5b0-330f-4eb4-86dd-c958c280d6e7" />
+  <Project Path="WebUI/WebUI.csproj" Id="7b1afb78-0837-40ba-853f-1e272db27a56" />
+</Solution>

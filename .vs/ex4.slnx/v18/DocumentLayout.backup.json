@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\down\\ex4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1AFB78-0837-40BA-853F-1E272DB27A56}|WebUI\\WebUI.csproj|d:\\down\\ex4\\webui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7B1AFB78-0837-40BA-853F-1E272DB27A56}|WebUI\\WebUI.csproj|solutionrelative:webui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E9A5B0-330F-4EB4-86DD-C958C280D6E7}|DAL\\DAL.csproj|d:\\down\\ex4\\dal\\exer1dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6E9A5B0-330F-4EB4-86DD-C958C280D6E7}|DAL\\DAL.csproj|solutionrelative:dal\\exer1dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E9A5B0-330F-4EB4-86DD-C958C280D6E7}|DAL\\DAL.csproj|d:\\down\\ex4\\dal\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6E9A5B0-330F-4EB4-86DD-C958C280D6E7}|DAL\\DAL.csproj|solutionrelative:dal\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1AFB78-0837-40BA-853F-1E272DB27A56}|WebUI\\WebUI.csproj|d:\\down\\ex4\\webui\\customerwform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1AFB78-0837-40BA-853F-1E272DB27A56}|WebUI\\WebUI.csproj|solutionrelative:webui\\customerwform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1AFB78-0837-40BA-853F-1E272DB27A56}|WebUI\\WebUI.csproj|d:\\down\\ex4\\webui\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7B1AFB78-0837-40BA-853F-1E272DB27A56}|WebUI\\WebUI.csproj|solutionrelative:webui\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1AFB78-0837-40BA-853F-1E272DB27A56}|WebUI\\WebUI.csproj|d:\\down\\ex4\\webui\\customerwform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7B1AFB78-0837-40BA-853F-1E272DB27A56}|WebUI\\WebUI.csproj|solutionrelative:webui\\customerwform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1122F9DA-F023-459A-9252-E3AADF6CE7CD}|BLL\\BLL.csproj|d:\\down\\ex4\\bll\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1122F9DA-F023-459A-9252-E3AADF6CE7CD}|BLL\\BLL.csproj|solutionrelative:bll\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E9A5B0-330F-4EB4-86DD-C958C280D6E7}|DAL\\DAL.csproj|d:\\down\\ex4\\dal\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6E9A5B0-330F-4EB4-86DD-C958C280D6E7}|DAL\\DAL.csproj|solutionrelative:dal\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E9A5B0-330F-4EB4-86DD-C958C280D6E7}|DAL\\DAL.csproj|d:\\down\\ex4\\dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6E9A5B0-330F-4EB4-86DD-C958C280D6E7}|DAL\\DAL.csproj|solutionrelative:dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\down\\ex4\\WebUI\\Views\\Web.config",
+              "RelativeDocumentMoniker": "WebUI\\Views\\Web.config",
+              "ToolTip": "D:\\down\\ex4\\WebUI\\Views\\Web.config",
+              "RelativeToolTip": "WebUI\\Views\\Web.config",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAwDgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-28T02:32:21.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\down\\ex4\\WebUI\\Web.config",
+              "RelativeDocumentMoniker": "WebUI\\Web.config",
+              "ToolTip": "D:\\down\\ex4\\WebUI\\Web.config*",
+              "RelativeToolTip": "WebUI\\Web.config*",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAwEoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-28T02:32:20.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerWForm.aspx.cs",
+              "DocumentMoniker": "D:\\down\\ex4\\WebUI\\CustomerWForm.aspx.cs",
+              "RelativeDocumentMoniker": "WebUI\\CustomerWForm.aspx.cs",
+              "ToolTip": "D:\\down\\ex4\\WebUI\\CustomerWForm.aspx.cs",
+              "RelativeToolTip": "WebUI\\CustomerWForm.aspx.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T02:30:05.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerWForm.aspx",
+              "DocumentMoniker": "D:\\down\\ex4\\WebUI\\CustomerWForm.aspx",
+              "RelativeDocumentMoniker": "WebUI\\CustomerWForm.aspx",
+              "ToolTip": "D:\\down\\ex4\\WebUI\\CustomerWForm.aspx",
+              "RelativeToolTip": "WebUI\\CustomerWForm.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-28T02:29:31.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "D:\\down\\ex4\\BLL\\CustomerService.cs",
+              "RelativeDocumentMoniker": "BLL\\CustomerService.cs",
+              "ToolTip": "D:\\down\\ex4\\BLL\\CustomerService.cs",
+              "RelativeToolTip": "BLL\\CustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T02:22:04.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "D:\\down\\ex4\\DAL\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\CustomerRepository.cs",
+              "ToolTip": "D:\\down\\ex4\\DAL\\CustomerRepository.cs",
+              "RelativeToolTip": "DAL\\CustomerRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAApwB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T02:19:34.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Exer1DbContext.cs",
+              "DocumentMoniker": "D:\\down\\ex4\\DAL\\Exer1DbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\Exer1DbContext.cs",
+              "ToolTip": "D:\\down\\ex4\\DAL\\Exer1DbContext.cs",
+              "RelativeToolTip": "DAL\\Exer1DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T02:16:15.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\down\\ex4\\DAL\\Customer.cs",
+              "RelativeDocumentMoniker": "DAL\\Customer.cs",
+              "ToolTip": "D:\\down\\ex4\\DAL\\Customer.cs",
+              "RelativeToolTip": "DAL\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T02:10:16.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\down\\ex4\\DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "DAL\\Class1.cs",
+              "ToolTip": "D:\\down\\ex4\\DAL\\Class1.cs",
+              "RelativeToolTip": "DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T02:09:22.63Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
